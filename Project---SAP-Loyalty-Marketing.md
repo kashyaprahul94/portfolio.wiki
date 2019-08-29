@@ -1,3 +1,14 @@
 # SAP Loyalty Marketing
 
-The solution is a cloud offering by SAP for the customers who need to increase the engagement and retention of their end consumers by treating them special, give them rewards and exclusive benefits, etc.
+The solution was a cloud offering by SAP for the customers who need to increase the engagement and retention of their end consumers by treating them special, give them rewards and exclusive benefits, etc.
+
+SAP Loyalty Marketing as a Cloud Product was built using next generation cloud technologies, designed with Micro-Service Architecture in mind, deployed on SAP Cloud Platform harnessing CloudFoundry. Infrastructure wise, it was partnered with Google, Azure, & AWS for their respective cloud hosting.
+
+I was one of the `Architect` for this product, and was responsible for - 
+* Initial POCs for the feasibility study of the platform.
+* Foundation layer of core services which facilitated core blocks of the products such as **Multi-Tenancy**, **Customer Onboarding**, etc.
+* Development of Micro-Services in **Node.JS & TypeScript** for integrations with external Cloud & On-Premise solutions of SAP.
+* End to end **Technical Commercialization** process of the product to get it on SAP price list.
+* Designing the initial full **CI/CD model**, **Pipeline setup**, **Branching model** etc.
+* Creating different small Apps & Scripts to boost the **Developer Productivity**.
+* Mentoring other colleagues.
