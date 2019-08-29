@@ -8,7 +8,7 @@ I was one of the `Architect` for this product and responsible for -
 * Initial POCs for the feasibility study of the platform.
 * Creating the overall **System Design**.
 * Foundation layer of core services which facilitated core blocks of the products such as **Multi-Tenancy**, **Customer Onboarding**, etc.
-* Development of Micro-Services in **Node.JS & TypeScript** for integrations with external Cloud & On-Premise solutions of SAP.
+* Development of Micro-Services in **Node.JS & TypeScript** for **Integrations** with external Cloud & On-Premise solutions of SAP, **Service Brokers**, **API Gateway** etc.
 * End to end **Technical Commercialization** process of the product to get it on SAP price list.
 * Designing the initial full **CI/CD model**, **Pipeline setup**, **Branching model** etc.
 * Creating different small Apps & Scripts to boost the **Developer Productivity**.
