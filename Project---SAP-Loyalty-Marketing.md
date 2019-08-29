@@ -4,11 +4,14 @@ The solution was a cloud offering by SAP for the customers who need to increase 
 
 SAP Loyalty Marketing as a Cloud Product was built using next generation cloud technologies, designed with Micro-Service Architecture in mind, deployed on SAP Cloud Platform harnessing CloudFoundry. Infrastructure wise, it was partnered with Google, Azure, & AWS for their respective cloud hosting.
 
-I was one of the `Architect` for this product, and was responsible for - 
+I was one of the `Architect` for this product and responsible for - 
 * Initial POCs for the feasibility study of the platform.
+* Creating the overall **System Design**.
 * Foundation layer of core services which facilitated core blocks of the products such as **Multi-Tenancy**, **Customer Onboarding**, etc.
 * Development of Micro-Services in **Node.JS & TypeScript** for integrations with external Cloud & On-Premise solutions of SAP.
 * End to end **Technical Commercialization** process of the product to get it on SAP price list.
 * Designing the initial full **CI/CD model**, **Pipeline setup**, **Branching model** etc.
 * Creating different small Apps & Scripts to boost the **Developer Productivity**.
+* Converting Business Requirements into Technical items from **Product Owner**, co-ordinating with **Scrum Master** to plan the delivery better.
+* Maintaining the **Technical Guidelines & Best Practices**. Providing review on the system designs for team members.
 * Mentoring other colleagues.
