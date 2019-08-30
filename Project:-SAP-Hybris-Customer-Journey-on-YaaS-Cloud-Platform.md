@@ -5,11 +5,11 @@ The solution was built to fill an important piece into puzzle of Marketing, to b
 
 For this product, i was responsible for -
 
-* Creating the re-usable components and directives which could be Draggable, Droppable, Resizable, Rotatable etc.
+* Creating the **re-usable components and directives** which could be **Draggable, Droppable, Resizable, Rotatable** etc.
 * Creating components for 
-  * Rich-Textboxes, which user could write text, select fonts, background & text color, resize them, rotate them, drag them.
-  * Images, which user could upload from local computer, resize them, rotate them, drag them.
-  * Notes, which user could use to write special comments, or make a todo.
-  * Annotations, such as Arrows, which could depict the flow of the idea, resize them, rotate them, drag them.
-  * Containers, a group of other sub-containers, to imagine a complete flow which could be resized, rotated, dragged, dropped.
-* Writing wrapper on top of jQuery libraries.
+  * **Rich-Textboxes**, which user could write text, select fonts, background & text color, resize them, rotate them, drag them.
+  * **Images**, which user could upload from local computer, resize them, rotate them, drag them.
+  * **Notes**, which user could use to write special comments, or make a todo.
+  * **Annotations**, such as Arrows, which could depict the flow of the idea, resize them, rotate them, drag them.
+  * **Containers**, a group of other sub-containers, to imagine a complete flow which could be resized, rotated, dragged, dropped.
+* Writing wrapper on top of **jQuery** libraries.
