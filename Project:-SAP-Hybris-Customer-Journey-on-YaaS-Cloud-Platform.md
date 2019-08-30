@@ -1,4 +1,5 @@
 # SAP Hybris Customer Journey on YaaS Cloud Platform
+> #JavaScript, #Angular JS, #jQuery, #Bootstrap
 
 The solution was built to fill an important piece into puzzle of Marketing, to be specific, the ideation phase of any marketing activity. Marketeer could write notes, draw some annotations, add images, group activities, just to name a few of the features of the product. It helped them to visualize the whole story of the Product starting from idea till the execution. 
 
