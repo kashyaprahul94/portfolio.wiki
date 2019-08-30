@@ -1,5 +1,5 @@
 # SAP Marketing - Mobile Channel
-> #iOS, #Swift, #CocoaPods, #Reactive Programming, #Google Firebase
+> #iOS, #Swift, #CocoaPods, #Google Firebase, #Reactive Programming, #Design Patterns
 
 SAP Marketing solution was available as Cloud & On-Premise full suite built for end to end marketing applications. For example, **Mass Campaigns, Consumer Profile, Segmentation, Offers, Lead Nurture Stream** etc.
 
