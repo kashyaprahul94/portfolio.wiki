@@ -1,5 +1,5 @@
 # SAP Loyalty Marketing
-> #TypeScript, #Node.JS, #Redis, #CloudFoundry, #Micro-Services, #Open Service Broker, #SAP Cloud Platform, #Apache Kafka, #SAP HANA, #OAuth2, #Apple Wallet, #DevOps, #Jenkins, #Kibana, #Functional & Async Programming
+> #JavaScript, #TypeScript, #Node.JS, #Redis, #CloudFoundry, #Micro-Services, #Open Service Broker, #SAP Cloud Platform, #Apache Kafka, #SAP HANA, #OAuth2, #Apple Wallet, #DevOps, #Jenkins, #Kibana, #Functional & Async Programming
 
 The solution was a cloud offering by SAP for the customers who need to increase the engagement and retention of their end consumers by treating them special, give them rewards and exclusive benefits, etc.
 
