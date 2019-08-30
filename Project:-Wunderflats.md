@@ -1,2 +1,2 @@
 # Wunderflats
-> *JavaScript, #TypeScript, #Node.JS, #React, #NextJS, #MongoDB, #Docker, #Kubernetes, #Google Cloud Platform, #DevOps, #BitBucket
+> *JavaScript, #TypeScript, #Node.JS, #React, #NextJS, #GraphQL, #MongoDB, #Docker, #Kubernetes, #Google Cloud Platform, #DevOps, #BitBucket
