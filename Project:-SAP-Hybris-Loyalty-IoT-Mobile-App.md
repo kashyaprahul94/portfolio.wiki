@@ -1,5 +1,5 @@
 # SAP Hybris Loyalty IoT Mobile App
-> #JavaScript, #Angular JS, #ionic, #Cordova, #iBeacon, #GeoFence, #Apple Wallet, #Google Wallet, #CloudFoundry, #YaaS
+> #JavaScript, #Angular JS, #ionic, #Cordova, #Apple Wallet, #Google Wallet, #CloudFoundry, #YaaS
 
 SAP Hybris Loyalty being a Cloud solution was very easy to integrate with edge devices, such as POS devices, Mobile, etc. It offered various public APIs for different business objects. GeoMarketing was one of the eye candy feature the product had. It abstracted all the convoluted processes into simple MicroServices such as Offers, iBeacon, Geofences, to name a few.
 
