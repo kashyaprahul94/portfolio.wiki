@@ -1,7 +1,7 @@
 # SAP Loyalty Marketing on SAP Cloud Platform
 > #JavaScript, #TypeScript, #Node.JS, #Redis, #CloudFoundry, #Micro-Services, #Open Service Broker, #SAP Cloud Platform, #Apache Kafka, #SAP HANA, #OAuth2, #DevOps, #Jenkins, #Kibana, #Cloud Native Architecture
 
-The solution was a cloud offering by SAP for the customers who need to increase the engagement and retention of their end consumers by treating them special, give them rewards and exclusive benefits, etc.
+The solution was a cloud offering by SAP which helped customers to identify Loyal customers to the business, connect & benefit them from Loyalty program, retain them into business & convert them into Brand Advocate. It helped them to increase the engagement and retention of their end consumers by treating them special, give them rewards and exclusive benefits, etc.
 
 SAP Loyalty Marketing as a Cloud Product was built using next generation cloud technologies, designed with Micro-Service Architecture in mind, deployed on SAP Cloud Platform harnessing CloudFoundry. Infrastructure wise, it was partnered with Google, Azure, & AWS for their respective cloud hosting.
 
