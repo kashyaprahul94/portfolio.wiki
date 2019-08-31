@@ -14,3 +14,4 @@ For this product, i was responsible for -
 * The whole **SDK** written in **Swift** for **iOS**, supporting **Swift 2, Swift 3, & Swift 4** versions. Using **Cocoapods** to harness package management.
 * Integration of SDK with **Google Firebase** for **Push Notification Service**.
 * A demo **iOS application** to show case the whole use case, again written in **Swift** and put on the internal GitHub as a sample.
+* To **release** the built **artifacts**, i integrated the whole process with **SAP central build service** called **xMAKE**.
