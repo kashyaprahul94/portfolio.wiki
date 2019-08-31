@@ -19,5 +19,5 @@ I was one of the `Architect` for this product and responsible for -
 I even handled `DevOps` role for this product too, which included -
 * Designing the initial full **CI/CD model**, **Pipeline setup**, **Branching model** etc.
 * Using **Jenkins Pipelines**, with **Blue Ocean** plugin, created **templates** for different build jobs, which with just one click built the artifact, ran tests, ran security checks, ran vulnerability tests, deployed to CloudFoundry.
-* Integrated with **SAP** central build tool called **xMAKE**, to release the product.
+* Integrated with **SAP central build service** called **xMAKE**, to release the product.
 * Created helper scripts in **Groovy**, which were re-used across the repositories.
