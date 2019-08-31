@@ -9,7 +9,7 @@ The business use case was to demonstrate an end to end story where, a Marketeer 
 
 To realize this use case, i was responsible for - 
 * Overall **architecture** of the end to end use case.
-* To build a Mobile Application, using **Cordova & ionic Framework** leveraging **Angular JS**.
+* Building a Mobile Application, using **Cordova & ionic Framework** leveraging **Angular JS**.
 * **Consume Micro-Services** from cloud.
-* Integrate with **iBeacon & GeoFencing** native APIs.
-* Integrate with **Apple & Google wallet** to save those offers or user's Loyalty membership card into Mobile Wallet.
+* Integrating with **iBeacon & GeoFencing** native APIs.
+* Integrating with **Apple & Google wallet** to save those offers or user's Loyalty membership card into Mobile Wallet.
