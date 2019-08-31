@@ -7,7 +7,7 @@ The business use case was to demonstrate an end to end story where, a Marketeer 
 
 > So let's say, a person enters a shop, and as soon as she/he enters, they receive a push notification saying that they got a 10% discount coupon as a welcome gift ^_^
 
-To realize this use case, i was responsible for - 
+To realize this use case, as a `Mobile Developer` i was responsible for - 
 * Overall **architecture** of the end to end use case.
 * Building a Mobile Application, using **Cordova & ionic Framework** leveraging **Angular JS**.
 * **Consume Micro-Services** from cloud.
