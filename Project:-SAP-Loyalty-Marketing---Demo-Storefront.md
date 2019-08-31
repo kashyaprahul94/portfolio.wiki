@@ -1,5 +1,5 @@
 # SAP Loyalty Marketing - Demo Storefront
-> #TypeScript, #Angular 4, #Bootstrap, #Frontend, #Backend for Frontend, #CloudFoundry, #Commerce, #SAP Cloud Platform
+> #TypeScript, #Angular 4, #Bootstrap, #Full Stack, #Backend for Frontend, #CloudFoundry, #Commerce, #SAP Cloud Platform
 
 The storefront was designed to demonstrate the SAP Loyalty Marketing capabilities by consuming its RESTful Micro-Services. This provided a web shop end user experience where a full blown customer Loyalty profile is visible to the user, orders can be placed, points can be redeemed etc.
 
