@@ -3,7 +3,7 @@
 
 The solution was built to fill an important piece into puzzle of Marketing, to be specific, the ideation phase of any marketing activity. Marketeer could write notes, draw some annotations, add images, group activities, just to name a few of the features of the product. It helped them to visualize the whole story of the Product starting from idea till the execution. 
 
-For this product, i was responsible for -
+For this product, i worked as a `Frontend Engineer` & was responsible for -
 
 * Creating the **re-usable components and directives** which could be **Draggable, Droppable, Resizable, Rotatable** etc.
 * Creating components for 
