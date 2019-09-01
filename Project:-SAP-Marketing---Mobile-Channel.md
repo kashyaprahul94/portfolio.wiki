@@ -9,7 +9,7 @@ That was the foundation of this product, to enable customers to integrate their
 
 For this product, i worked as a `Mobile Developer` was responsible for -
 
-* Initial POC for Push Notifications leveraging integration with **Google Firebase**
+* Initial POC for Push Notifications leveraging integration with **Google Firebase**.
 * Overall architecture & design of the SDK patterns so that both iOS & Android variant remained on par.
 * The whole **SDK** written in **Swift** for **iOS**, supporting **Swift 2, Swift 3, & Swift 4** versions. Using **Cocoapods** to harness package management.
 * Integration of SDK with **Google Firebase** for **Push Notification Service**.
