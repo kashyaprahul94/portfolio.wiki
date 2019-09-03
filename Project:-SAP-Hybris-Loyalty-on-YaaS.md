@@ -3,7 +3,7 @@
 
 The solution was a cloud offering by SAP which helped customers to identify Loyal customers to the business, connect & benefit them from Loyalty program, retain them into business & convert them into Brand Advocate. It helped them to increase the engagement and retention of their end consumers by treating them special, give them rewards and exclusive benefits, etc.
 
-SAP Hybris Loyalty as a Cloud Product was built using next generation cloud technologies, designed with Micro-Service Architecture in mind, deployed on Hybris as a Service (YaaS) cloud platform, harnessing CloudFoundry. 
+SAP Hybris Loyalty as a Cloud Product was built using next generation cloud technologies, designed with Micro-Service Architecture in mind, deployed on Hybris as a Service (YaaS) cloud platform, leveraging CloudFoundry. 
 
 For this product, i worked as a `Full Stack Engineer` and my responsibilities included -
 
