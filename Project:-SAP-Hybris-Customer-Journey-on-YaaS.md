@@ -5,7 +5,7 @@ The solution was built to fill an important piece into puzzle of Marketing, to b
 
 For this product, i worked as a `Frontend Engineer` & was responsible for -
 
-* Creating the **re-usable components and directives** which could be **Draggable, Droppable, Resizable, Rotatable** etc.
+* Creating **reusable components and directives** which could be **Draggable, Droppable, Resizable, Rotatable** etc.
 * Creating components for 
   * **Rich-Textboxes**, which user could write text, select fonts, background & text color, resize them, rotate them, drag them.
   * **Images**, which user could upload from local computer, resize them, rotate them, drag them.
