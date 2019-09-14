@@ -6,6 +6,5 @@ Wunderflats is a Housing as a Service cloud platform which offers furnished apar
 The product is built using next-gen technologies, surrounded with JavaScript at some point. It has various Frontend applications catering different requirements to the End Users (Main Website), Landlords (Landlord Dashboard), Internal Business People (CRM). 
 
 I am working as a `Senior Software Engineer` in an Agile team, and responsible for -
-* Product Development.
-* Developer Productivity.
-* Mentorship to Junior colleagues.
+* Product development by working in a small Agile team, focusing on one business area, delivering features as per the roadmap, mitigating manual processes as far as possible, enhancing core operations of business with technology.
+* Developer productivity, by providing set of tools, scripts, which can reduce day to day manual work.
