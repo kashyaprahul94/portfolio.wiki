@@ -3,8 +3,10 @@
 
 Wunderflats is a Housing as a Service cloud platform which offers furnished apartments for stays of 1 month or longer. It serves for both B2C & B2B scenarios.
 
-The product is built using next-gen technologies, surrounded with JavaScript at some point. It has various Frontend applications catering different requirements to the End Users (Main Website), Landlords (Landlord Dashboard), Internal Business People (CRM). 
+I was working as a `Senior Software Engineer` in an Agile team, and responsible for -
 
-I am working as a `Senior Software Engineer` in an Agile team, and responsible for -
-* Product development by working in a small Agile team, focusing on one business area, delivering features as per the roadmap, mitigating manual processes as far as possible, enhancing core operations of business with technology.
-* Developer productivity, by providing set of tools, scripts, which can reduce day to day manual work.
+* Development of mostly backend related features for the Wunderflats website such as "Online Signing", "Contract Review", etc; as well as implementation of changes to the CRM system.
+* Overall technical implementation for Marketing Automation project.
+* Designing the company's initial Data Wiki to document Wunderflat's database model.
+* Paring with and mentoring of junior colleagues in the team.
+* Interviewing candidates for backend positions as well as automating the interview exercises.
